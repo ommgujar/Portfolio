@@ -99,12 +99,12 @@ document.addEventListener('DOMContentLoaded', () => {
   const closeModalBtn = document.getElementById('closeModalBtn');
 
   const caseStudies = {
-    devfeed: {
-      title: 'DevFeed — Tech Blogging & Snippet Platform',
+    videoconf: {
+      title: 'Video Conferencing & AI Meeting App',
       body: `
-        <p><strong>Overview:</strong> A full-stack developer publishing platform for writing Markdown tutorials, organizing reusable code snippets, and engaging with posts through comments and reactions.</p>
-        <p><strong>Frontend Architecture:</strong> Built with React and Redux for predictable state management across feeds, article editors, and user reactions, paired with a client-side Markdown parser and syntax highlighting.</p>
-        <p><strong>Backend & Data Layer:</strong> Powered by Node.js, Express REST APIs, and MongoDB schemas for users, articles, tagged snippets, and nested comment threads with JWT-based authentication.</p>
+        <p><strong>Core Video Conferencing:</strong> Pre-join lobby with live camera preview, mic/camera toggles, name validation, and invite link copy. Multi-user WebRTC + Socket.IO video/audio in a responsive auto-grid with call timer, screen sharing, and guest or authenticated access.</p>
+        <p><strong>AI Meeting Assistant:</strong> Real-time browser live captions with mic level meter, Gemini AI voice recording &amp; transcription, structured &ldquo;Catch Me Up&rdquo; summaries (TL;DR, Key Topics, Decisions, Action Items, Open Questions) with one-click Markdown copy, and MongoDB-saved meeting history.</p>
+        <p><strong>Engagement &amp; Interactive Tools:</strong> Live multiple-choice polls &amp; quizzes with real-time progress bars, server-synced Pomodoro focus/break timer, local ambient audio &amp; shared soundboard effects, plus real-time chat, participant list, Raise Hand, and floating emoji reactions.</p>
       `
     }
   };
