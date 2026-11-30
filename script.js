@@ -99,14 +99,13 @@ document.addEventListener('DOMContentLoaded', () => {
   const closeModalBtn = document.getElementById('closeModalBtn');
 
   const caseStudies = {
-    campuskart: {
-      
-    },
-    algotrack: {
-     
-    },
     devfeed: {
-     
+      title: 'DevFeed — Tech Blogging & Snippet Platform',
+      body: `
+        <p><strong>Overview:</strong> A full-stack developer publishing platform for writing Markdown tutorials, organizing reusable code snippets, and engaging with posts through comments and reactions.</p>
+        <p><strong>Frontend Architecture:</strong> Built with React and Redux for predictable state management across feeds, article editors, and user reactions, paired with a client-side Markdown parser and syntax highlighting.</p>
+        <p><strong>Backend & Data Layer:</strong> Powered by Node.js, Express REST APIs, and MongoDB schemas for users, articles, tagged snippets, and nested comment threads with JWT-based authentication.</p>
+      `
     }
   };
 
@@ -114,7 +113,7 @@ document.addEventListener('DOMContentLoaded', () => {
     btn.addEventListener('click', () => {
       const key = btn.getAttribute('data-project');
       const study = caseStudies[key];
-      if (!study) return;
+      if (!study || !study.title || !study.body) return;
 
       modalContainer.innerHTML = `<h2>${study.title}</h2><div class="modal-body">${study.body}</div>`;
       caseStudyModal.classList.add('open');
